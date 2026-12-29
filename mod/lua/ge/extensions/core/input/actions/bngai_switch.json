@@ -1,0 +1,3 @@
+{
+"bngai_switch": {"cat": "gameplay", "order": 901, "ctx": "tlua", "onDown": "extensions.load('bngai_start') bngai_start.toggle()", "title": "Real Drivers: on / off", "desc": "Hands the traffic to human-like drivers, or back to the game's own."}
+}
